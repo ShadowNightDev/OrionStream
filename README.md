@@ -56,5 +56,3 @@ Jika Anda menyukai OrionPlus dan ingin mendukung pengembangannya (membantu biaya
 [![Ko-Fi](https://img.shields.io/badge/Ko--fi-Buy%20me%20a%20coffee-FF5E5B?style=for-the-badge&logo=ko-fi)](https://ko-fi.com/orionhub)
 [![Trakteer](https://img.shields.io/badge/Trakteer-Donate-be1e2d?style=for-the-badge)](https://trakteer.id/SupportOriob/tip)
 
-## 📄 Lisensi
-Proyek ini dilisensikan di bawah [MIT License](LICENSE).
