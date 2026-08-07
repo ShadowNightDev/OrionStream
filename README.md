@@ -25,7 +25,7 @@ OrionPlus adalah aplikasi streaming modern premium untuk perangkat Android. Dira
 - 🐉 **Donghua (Anime China):** *(Segera Hadir)*
 - 🎉 **Watch Party:** Nobar (Nonton Bareng) dan sinkronisasi tontonan dengan teman-teman Anda secara real-time.
 - 📱 **Remote Control (LIVE TV):** Kendalikan pengalaman menonton Anda dengan mudah tanpa ribet dari device lain.
-- 📺 Support STB / Smart TV: Nikmati pengalaman menonton terbaik di layar yang lebih besar.
+- 📺 Support STB / Android TV: Nikmati pengalaman menonton terbaik di layar yang lebih besar.
 - ⚡ **UI Modern:** Desain yang dinamis dan elegan untuk memberikan nuansa yang premium.
 
 ## 🚀 Panduan Instalasi
@@ -53,7 +53,5 @@ Bergabunglah dengan komunitas kami yang terus berkembang di Telegram! Dapatkan i
 ## 💖 Dukungan dan Donasi
 Jika Anda menyukai OrionPlus dan ingin mendukung pengembangannya (membantu biaya server dan agar fitur baru seperti Dracin & Donghua cepat rilis), pertimbangkan untuk berdonasi! 
 
-[![Saweria](https://img.shields.io/badge/Saweria-Support%20Us-FD8B31?style=for-the-badge)](https://saweria.co/orionhub)
-[![Ko-Fi](https://img.shields.io/badge/Ko--fi-Buy%20me%20a%20coffee-FF5E5B?style=for-the-badge&logo=ko-fi)](https://ko-fi.com/orionhub)
-[![Trakteer](https://img.shields.io/badge/Trakteer-Donate-be1e2d?style=for-the-badge)](https://trakteer.id/SupportOriob/tip)
+[![Donate](https://img.shields.io/badge/Donate-Support%20Us-FF5E5B)](https://donate.orionhub.site)
 
