@@ -4,6 +4,7 @@
 
   [![Latest Release](https://img.shields.io/github/v/release/ShadowNightDev/OrionPlus?label=Release&logo=github)](https://github.com/ShadowNightDev/OrionPlus/releases/latest)
   ![Platform](https://img.shields.io/badge/Platform-Android-3DDC84?logo=android&logoColor=white)
+  ![Downloads](https://img.shields.io/github/downloads/ShadowNightDev/OrionPlus/total?color=6c47ff&label=Downloads)
 
   [![Website](https://img.shields.io/badge/Website-orionhub.site-0aa2ff?logo=google-chrome)](https://orionhub.site)
   [![Telegram](https://img.shields.io/badge/Telegram-Join%20us-2CA5E0?logo=telegram)](https://t.me/orionhub_site)
