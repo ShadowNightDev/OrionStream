@@ -9,7 +9,7 @@
   [![Website](https://img.shields.io/badge/Website-orionhub.site-0aa2ff?logo=google-chrome)](https://orionhub.site)
   [![Telegram](https://img.shields.io/badge/Telegram-Join%20us-2CA5E0?logo=telegram)](https://t.me/orionhub_site)
 
-  [![Donate](https://img.shields.io/badge/Donate-Saweria%20%7C%20Ko--Fi%20%7C%20Trakteer-orange?style=for-the-badge)](#-dukungan-dan-donasi)
+  [![Donate](https://img.shields.io/badge/Donate-Support%20Us-FF5E5B)](https://donate.orionhub.site)
 </div>
 
 ---
