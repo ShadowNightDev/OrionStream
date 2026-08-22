@@ -2,7 +2,7 @@
   <h1>🌌 OrionPlus</h1>
   <p><strong>The new standard for media streaming.</strong></p>
 
-  [![Latest Release](https://img.shields.io/github/v/release/ShadowNightDev/OrionPlus?label=Release&logo=github)](https://github.com/ShadowNightDev/OrionPlus/releases/latest)
+  ![Downloads](https://img.shields.io/github/downloads/ShadowNightDev/OrionPlus/total?color=6c47ff&label=Downloads)
   ![Platform](https://img.shields.io/badge/Platform-Android-3DDC84?logo=android&logoColor=white)
   ![Downloads](https://img.shields.io/github/downloads/ShadowNightDev/OrionPlus/total?color=6c47ff&label=Downloads)
 
