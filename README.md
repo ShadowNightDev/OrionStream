@@ -1,5 +1,5 @@
 <div align="center">
-  <h1>🌌 OrionPlus</h1>
+  <h1>OrionStreamm</h1>
   <p><strong>The new standard for media streaming.</strong></p>
 
   ![Downloads](https://img.shields.io/github/downloads/ShadowNightDev/OrionPlus/total?color=6c47ff&label=Downloads)
